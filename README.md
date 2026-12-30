@@ -62,28 +62,6 @@ I build scalable web applications using modern technologies and explore emerging
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
----
-
-## 🎯 Featured Projects
-
-### 💬 [MERN Todo Application](https://github.com/RAGASUDHA-B/mern_todo)
-Full-stack todo application demonstrating complete MERN stack capabilities.
-- **Tech Stack:** MongoDB, Express, React, Node.js
-- **Key Features:** Create/update/delete todos, persistent storage, responsive design
-- **Status:** ✅ Completed | 🚀 [Live Demo](https://your-mern-todo-deployment.com)
-
-### 🤖 [LangChain RAG Starter](https://github.com/RAGASUDHA-B/langchain-rag-starter)
-Retrieval-Augmented Generation implementation using LangChain for intelligent AI applications.
-- **Tech Stack:** Python, LangChain, AI/ML
-- **Key Features:** Document retrieval, intelligent responses, modern AI patterns
-- **Status:** 🚀 In Progress
-
-### 💼 [BharathBiz - Business App](https://github.com/RAGASUDHA-B/bharatbiz)
-Business management application with collaborative features.
-- **Tech Stack:** JavaScript, React, Node.js
-- **Status:** ✅ Completed
-
----
 
 ## 📊 Current Learning & Goals
 
